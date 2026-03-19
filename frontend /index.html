@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MindSpace AI 🧠✨</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>🧠 MindSpace AI</h1>
+    <p class="tagline">your second brain but hotter</p>
+
+    <div class="input-box">
+      <textarea id="noteInput" placeholder="drop your thoughts here..."></textarea>
+      <button onclick="addNote()">✨ Save Thought</button>
+    </div>
+
+    <div class="search-box">
+      <input id="searchInput" placeholder="search your brain..." oninput="searchNotes()" />
+    </div>
+
+    <div id="notesContainer"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
